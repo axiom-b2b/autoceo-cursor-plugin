@@ -1,0 +1,14 @@
+{
+  "name": "autoceo",
+  "description": "AutoCEO MCP — business Memory, content calendar, CRM, and invoices for subscribed workspaces.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Axiom B2B Ltd",
+    "email": "hello@autoceo.io"
+  },
+  "homepage": "https://autoceo.io/connect",
+  "license": "MIT",
+  "keywords": ["autoceo", "mcp", "business", "crm", "memory", "content"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/"
+}
