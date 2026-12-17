@@ -5,7 +5,7 @@ description: Connect and use AutoCEO MCP for subscribed workspace Memory, drafts
 
 # AutoCEO MCP — get started
 
-AutoCEO is the system of record. ChatGPT is the keyboard for an organisation **owner** on an active **trial or paid** plan.
+AutoCEO is the system of record. Cursor is the keyboard for an organisation **owner** on an active **trial or paid** plan.
 
 ## Before tools
 
